@@ -1,0 +1,12 @@
+{
+  "name": "bolbridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn mixed English and Roman Urdu into a handoff for each support team. Mask common identifiers before exporting.",
+  "scripts": {
+    "test": "node --test tests/threadline.test.cjs tests/experiment.test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

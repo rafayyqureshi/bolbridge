@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#08786b" />
+    <title>Threadline · Bilingual support desk</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="#/inbox">
+          <svg
+            width="36"
+            height="36"
+            viewBox="0 0 40 40"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="40" height="40" rx="12" fill="#00796b" />
+            <path
+              d="M8 21L16 13C21 8 26 10 30 10M10 27L22 15C25 12 28 13 31 13"
+              stroke="#9AF1CE"
+              stroke-width="3.4"
+              stroke-linecap="round"
+            />
+            <path
+              d="M8 26L20 14C24 10 27 11 30 11M11 31L25 17C27 15 29 16 31 16M19 31L30 20"
+              stroke="#fff"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+          </svg>
+          Threadline</a
+        >
+        <nav>
+          <a class="tab" href="#/inbox" id="nav-inbox"
+            ><i data-icon="messages-square"></i>Inbox</a
+          >
+          <a class="tab" href="#/model" id="nav-model"
+            ><i data-icon="chart-column-big"></i>Model report</a
+          >
+        </nav>
+        <div class="utilities">
+          <span class="local"
+            ><i data-icon="shield-check"></i>Runs locally</span
+          >
+          <button
+            class="icon"
+            title="Reset session"
+            aria-label="Reset session"
+            id="reset"
+          >
+            <i data-icon="rotate-ccw"></i>
+          </button>
+          <button class="secondary" id="export">
+            <i data-icon="download"></i>Export CSV
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="inbox">
+        <div class="pageHead">
+          <div>
+            <h1>Ticket inbox <span id="ticketCount" class="count"></span></h1>
+            <p>
+              Review suggested routes for English and Roman Urdu support
+              requests.
+            </p>
+          </div>
+          <div class="buttons">
+            <button class="secondary" id="batch">
+              <i data-icon="upload"></i>Batch import</button
+            ><button class="primary" id="create">
+              <i data-icon="plus"></i>New ticket
+            </button>
+          </div>
+        </div>
+        <div class="workspace panel" id="workspace">
+          <aside>
+            <div class="finder">
+              <label class="search"
+                ><i data-icon="search"></i
+                ><input
+                  type="search"
+                  id="q"
+                  placeholder="Search tickets"
+                  aria-label="Search tickets"
+              /></label>
+              <button
+                id="filter"
+                class="icon secondary"
+                title="Filter by route"
+                aria-label="Filter by route"
+              >
+                <i data-icon="list-filter"></i>
+              </button>
+            </div>
+            <div id="tabs"></div>
+            <div class="queue" id="queue"></div>
+          </aside>
+          <article id="detail" aria-label="Ticket details"></article>
+        </div>
+      </section>
+      <section id="model" hidden></section>
+      <footer>
+        <i data-icon="info"></i>Fictional sample inbox. Edits and training stay
+        in this tab until you reload or reset.
+      </footer>
+    </main>
+    <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+    <div id="notice" role="status" hidden></div>
+    <script src="icons.js"></script>
+    <script src="corpus.js"></script>
+    <script src="engine.js"></script>
+    <script src="app.js"></script>
+  <div style="text-align:center;padding:24px;font:14px sans-serif"><a href="./" style="color:inherit">← Back to BolBridge</a></div></body>
+</html>

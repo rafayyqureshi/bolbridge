@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BolBridge · Rafay Qureshi</title>
+    <meta
+      name="description"
+      content="Turn mixed English and Roman Urdu into a handoff for each support team. Mask common identifiers before exporting."
+    />
+    <link rel="stylesheet" href="desk.css" />
+  </head>
+  <body style="--hi: #8be6c2">
+    <header>
+      <a class="brand" href="./"><i></i>BolBridge</a>
+      <nav>
+        <a class="repo" href="https://github.com/rafayyqureshi/bolbridge"
+          >GitHub ↗︎</a
+        ><a href="lab.html">Trainer ↗︎</a>
+      </nav>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <div class="k">N° 04 &nbsp; / &nbsp; Bilingual triage</div>
+          <h1>Untangle a voice note transcript.</h1>
+        </div>
+        <p>
+          Turn mixed English and Roman Urdu into a handoff for each support
+          team. Mask common identifiers before exporting.
+        </p>
+      </div>
+      <div class="desk">
+        <section class="scene">
+          <div class="meta">
+            <span id="title"></span
+            ><output aria-live="polite" id="status"></output>
+          </div>
+          <div class="display">
+            <canvas
+              id="stage"
+              width="960"
+              height="500"
+              aria-label="Bilingual triage visualization"
+            ></canvas>
+            <div id="extra"></div>
+          </div>
+          <div class="tools" id="tools"></div>
+        </section>
+        <aside class="ctrl" id="ctrl"></aside>
+      </div>
+      <details>
+        <summary>How it works &amp; limitations</summary>
+        <p>
+          A rule-based splitter handles common English and Roman Urdu
+          conjunctions. A text classifier ranks six destinations. Editable
+          assignments take priority. Identifier patterns are incomplete. Always
+          review the masked text before sending it anywhere.
+        </p>
+        <br /><a
+          href="https://github.com/rafayyqureshi/bolbridge/blob/main/GUIDE.md"
+          style="color: #8be6c2"
+          >Read the trainer guide ↗︎</a
+        >
+      </details>
+    </main>
+    <footer>
+      <a href="https://github.com/rafayyqureshi">Rafay Qureshi ↗︎</a
+      ><span>Local processing · No API key</span
+      ><a href="https://github.com/rafayyqureshi/bolbridge">Source code ↗︎</a>
+    </footer>
+    <script src="engine.js"></script>
+    <script src="corpus.js"></script>
+    <script src="core.js"></script>
+    <script src="desk.js"></script>
+    <script src="tool.js"></script>
+  </body>
+</html>
