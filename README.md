@@ -2,7 +2,7 @@
  
 **Untangle a voice note transcript.** Turn mixed English and Roman Urdu into a handoff for each support team. Mask common identifiers before exporting.
 
-[Technical notes](GUIDE.md) · [Release notes](RELEASE.md)
+[Live demo](https://bolbridge-rafay.netlify.app/) · [Technical notes](GUIDE.md) · [Release notes](RELEASE.md)
 
 ![BolBridge workspace](preview.webp)
 
